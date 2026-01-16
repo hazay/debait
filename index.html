@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEBAIT - Unhook Your Mind</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .logo {
+            font-size: 4em;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 3em;
+            font-weight: 800;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .tagline {
+            font-size: 1.3em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .content-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 30px 0;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        .newsletter-header {
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .newsletter-header h2 {
+            color: #667eea;
+            font-size: 2em;
+        }
+
+        .date {
+            color: #999;
+            font-size: 0.9em;
+            margin-top: 5px;
+        }
+
+        .story {
+            margin: 30px 0;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            border-left: 4px solid #667eea;
+        }
+
+        .story h3 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .bait {
+            margin: 15px 0;
+            padding: 15px;
+            background: #fff3cd;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+        }
+
+        .bait strong {
+            color: #856404;
+        }
+
+        .reality {
+            margin: 15px 0;
+            padding: 15px;
+            background: #d4edda;
+            border-radius: 8px;
+            border-left: 4px solid #28a745;
+        }
+
+        .reality strong {
+            color: #155724;
+        }
+
+        .verdict {
+            margin-top: 15px;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        .verdict-safe {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .verdict-monitor {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .verdict-change {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+            opacity: 0.8;
+        }
+
+        .about {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            color: white;
+        }
+
+        .about h3 {
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .content-card {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🎣</div>
+            <h1>DEBAIT</h1>
+            <p class="tagline">Unhook your mind from media panic</p>
+        </header>
+
+        <div class="about">
+            <h3>What is DEBAIT?</h3>
+            <p>Most news is designed to trigger anxiety and keep you scrolling. DEBAIT cuts through the noise by showing you <strong>The Bait</strong> (sensational headline) vs. <strong>The Reality</strong> (what actually happened). Stop doom-scrolling. Start thinking clearly.</p>
+        </div>
+
+        <div class="content-card">
+            <div class="newsletter-header">
+                <h2>📰 This Week's DEBAIT</h2>
+                <p class="date">January 16, 2026</p>
+            </div>
+
+            <div id="newsletter-content">
+                
+        <div class="story">
+            <h3>🌍 Venezuelan opposition leader offers Nobel medal to Trump</h3>
+            
+            <div class="bait">
+                <strong>🎣 The Bait:</strong> "SHOCKING: Nobel Winner SURRENDERS Prize to Trump in Desperate Move!"
+            </div>
+            
+            <div class="reality">
+                <strong>✅ The Reality:</strong> Opposition leader María Corina Machado said she 'presented' her medal to Trump, though it's unclear if he accepted it or what this symbolic gesture means practically.
+            </div>
+            
+            <div class="verdict verdict-safe">
+                Verdict: 🟢 Safe to Ignore
+            </div>
+        </div>
+        
+        <div class="story">
+            <h3>⚖️ Iran demands payment for return of protesters' bodies</h3>
+            
+            <div class="bait">
+                <strong>🎣 The Bait:</strong> "HORRIFIC: Iran Holds Dead Bodies HOSTAGE for Ransom Money!"
+            </div>
+            
+            <div class="reality">
+                <strong>✅ The Reality:</strong> Security forces are reportedly requiring families to pay fees before releasing bodies of protesters, adding financial burden to grief during ongoing unrest.
+            </div>
+            
+            <div class="verdict verdict-monitor">
+                Verdict: 🟡 Monitor
+            </div>
+        </div>
+        
+        <div class="story">
+            <h3>🌍 European troops arrive in Greenland amid Trump's interest</h3>
+            
+            <div class="bait">
+                <strong>🎣 The Bait:</strong> "WAR BREWING: Europe Rushes Troops to Greenland as Trump THREATENS Takeover!"
+            </div>
+            
+            <div class="reality">
+                <strong>✅ The Reality:</strong> France sent a small military contingent to Greenland following Trump's comments about US needing the territory. This appears to be routine military cooperation, not preparation for conflict.
+            </div>
+            
+            <div class="verdict verdict-monitor">
+                Verdict: 🟡 Monitor
+            </div>
+        </div>
+        
+        <div class="story">
+            <h3>🕌 Internal divisions emerge within Taliban leadership</h3>
+            
+            <div class="bait">
+                <strong>🎣 The Bait:</strong> "TALIBAN CIVIL WAR: Explosive Split Could DESTROY Afghanistan Government!"
+            </div>
+            
+            <div class="reality">
+                <strong>✅ The Reality:</strong> BBC investigation reveals disagreements among Taliban leaders about women's rights, internet access, and religious policies, showing normal internal political tensions.
+            </div>
+            
+            <div class="verdict verdict-safe">
+                Verdict: 🟢 Safe to Ignore
+            </div>
+        </div>
+        
+        <div class="story">
+            <h3>🗳️ Uganda counts votes as opposition claims election irregularities</h3>
+            
+            <div class="bait">
+                <strong>🎣 The Bait:</strong> "STOLEN ELECTION: Opposition EXPOSES Massive Vote Rigging in Uganda!"
+            </div>
+            
+            <div class="reality">
+                <strong>✅ The Reality:</strong> Vote counting underway in rematch between longtime president Yoweri Museveni and challenger Bobi Wine, with technical delays and typical opposition complaints about process.
+            </div>
+            
+            <div class="verdict verdict-monitor">
+                Verdict: 🟡 Monitor
+            </div>
+        </div>
+        
+        <div class="story">
+            <h3>🚂 Train accident in Thailand kills dozens after crane collapse</h3>
+            
+            <div class="bait">
+                <strong>🎣 The Bait:</strong> "DEADLY DISASTER: Massive Crane CRUSHES Train, Passengers Trapped in Mangled Metal!"
+            </div>
+            
+            <div class="reality">
+                <strong>✅ The Reality:</strong> A crane collapsed onto a train in northeastern Thailand, causing fatalities and injuries. Some passengers escaped or were rescued by local residents in the aftermath.
+            </div>
+            
+            <div class="verdict verdict-safe">
+                Verdict: 🟢 Safe to Ignore
+            </div>
+        </div>
+        
+        <div class="story">
+            <h3>⚡ Russia intensifies winter attacks on Ukraine's power grid</h3>
+            
+            <div class="bait">
+                <strong>🎣 The Bait:</strong> "PUTIN'S FREEZE WEAPON: Russia Launches Most DEVASTATING Winter Attack Ever!"
+            </div>
+            
+            <div class="reality">
+                <strong>✅ The Reality:</strong> Russia continues its strategy of targeting Ukraine's energy infrastructure during winter months, causing heating disruptions as part of ongoing military campaign.
+            </div>
+            
+            <div class="verdict verdict-safe">
+                Verdict: 🟢 Safe to Ignore
+            </div>
+        </div>
+        
+            </div>
+        </div>
+
+        <footer>
+            <p>DEBAIT is an automated news filter. No cookies, no tracking, no panic.</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Updated weekly • Built with Claude & Python</p>
+        </footer>
+    </div>
+</body>
+</html>
